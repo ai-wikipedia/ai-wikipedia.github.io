@@ -436,3 +436,8 @@ particle-1	파티클 1	Particle-1 (Particle AI)	model
 gemini-4-carbon	제미나이 4 카본	Gemini 4 Carbon (Google)	model
 mobile-agent	모바일 에이전트	Mobile GUI Agent (On-Device Phone Agent)	agent
 floorplan	플로어플랜	Floorplan (Interactive Codebase Map for Coding Agents)	tooling
+rust-anything	러스트 애니씽	rust-anything (Incremental Rust Migration with Behavioral Parity)	tooling
+fast-anything	패스트 애니씽	fast-anything (Port Only the Slow 5% to Rust)	tooling
+gemini-4-neon	제미나이 4 네온	Gemini 4 Neon (Google)	model
+gpt-6-2-astra	GPT-6.2 아스트라	GPT-6.2 Astra (OpenAI)	model
+claude-fable-5-2	클로드 페이블 5.2	Claude Fable 5.2 (Anthropic)	model

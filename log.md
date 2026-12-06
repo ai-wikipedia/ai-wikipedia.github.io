@@ -1,3 +1,7 @@
+## 2026-12-07 01:14
+- 추가: rust-anything, fast-anything, gemini-4-neon, gpt-6-2-astra, claude-fable-5-2
+- HOT: claude-code, mcp, bitter-lesson, agent-memory, google-antigravity, ai-slop, rust-anything, fast-anything, qwen
+
 ## 2026-11-02 08:16
 - 추가: floorplan
 - HOT: 

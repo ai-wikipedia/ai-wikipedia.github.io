@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7817461938422229" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-7817461938422229">
+<title>패스트 애니씽이란? (fast-anything) — AI Wiki</title>
+<meta name="description" content="패스트 애니씽이란? 앱 전체를 Rust로 다시 짜지 않고, 프로파일링으로 찾은 느린 함수 몇 개만 코딩 에이전트가 Rust로 옮기게 하는 오픈소스 CLI다. 옮긴 코드는 실제로 기록한 호출과 결과가 똑같을 때만 켜진다. Python·Node·Ruby 같은 언어로 짠 앱에서 CPU를 많이">
+<meta name="keywords" content="패스트 애니씽, fast-anything (Port Only the Slow 5% to Rust), Rust, 성능 최적화, 코딩 에이전트, 프로파일링, AI 용어">
+<meta property="og:type" content="article">
+<meta property="og:title" content="패스트 애니씽이란? (fast-anything) — AI Wiki">
+<meta property="og:description" content="패스트 애니씽이란? 앱 전체를 Rust로 다시 짜지 않고, 프로파일링으로 찾은 느린 함수 몇 개만 코딩 에이전트가 Rust로 옮기게 하는 오픈소스 CLI다. 옮긴 코드는 실제로 기록한 호출과 결과가 똑같을 때만 켜진다. Python·Node·Ruby 같은 언어로 짠 앱에서 CPU를 많이">
+<meta property="og:url" content="https://aiwiki.work/k/fast-anything.html">
+<meta property="og:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:site_name" content="AI Wiki">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-06">
+<meta property="article:modified_time" content="2026-12-06">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="패스트 애니씽이란? (fast-anything) — AI Wiki">
+<meta name="twitter:description" content="패스트 애니씽이란? 앱 전체를 Rust로 다시 짜지 않고, 프로파일링으로 찾은 느린 함수 몇 개만 코딩 에이전트가 Rust로 옮기게 하는 오픈소스 CLI다. 옮긴 코드는 실제로 기록한 호출과 결과가 똑같을 때만 켜진다. Python·Node·Ruby 같은 언어로 짠 앱에서 CPU를 많이">
+<meta name="twitter:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<link rel="canonical" href="https://aiwiki.work/k/fast-anything.html">
+<link rel="alternate" hreflang="ko" href="https://aiwiki.work/k/fast-anything.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "패스트 애니씽",
+  "alternateName": "fast-anything (Port Only the Slow 5% to Rust)",
+  "description": "앱 전체를 Rust로 다시 짜지 않고, 프로파일링으로 찾은 느린 함수 몇 개만 코딩 에이전트가 Rust로 옮기게 하는 오픈소스 CLI다. 옮긴 코드는 실제로 기록한 호출과 결과가 똑같을 때만 켜진다. Python·Node·Ruby 같은 언어로 짠 앱에서 CPU를 많이 쓰는 구간이 분명할 때 쓴다.",
+  "url": "https://aiwiki.work/k/fast-anything.html",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "AI Wiki",
+      "item": "https://aiwiki.work/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "도구",
+      "item": "https://aiwiki.work/c/tooling.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "패스트 애니씽",
+      "item": "https://aiwiki.work/k/fast-anything.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "패스트 애니씽 (fast-anything)",
+  "description": "앱 전체를 Rust로 다시 짜지 않고, 프로파일링으로 찾은 느린 함수 몇 개만 코딩 에이전트가 Rust로 옮기게 하는 오픈소스 CLI다. 옮긴 코드는 실제로 기록한 호출과 결과가 똑같을 때만 켜진다. Python·Node·Ruby 같은 언어로 짠 앱에서 CPU를 많이 쓰는 구간이 분명할",
+  "url": "https://aiwiki.work/k/fast-anything.html",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Wiki"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://aiwiki.work/k/fast-anything.html"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Noto Sans KR',sans-serif;background:#F3F0EB;color:#4a4540;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:40px 20px}
+  .wrap{max-width:720px;width:100%;background:#fff;border-radius:16px;padding:48px 40px;border:1px solid #e4dfd8}
+  .cat{font-size:11px;color:#a09888;margin-bottom:8px}
+  h1{font-size:30px;font-weight:900;color:#2d2a26;margin-bottom:4px}
+  .en{font-size:13px;color:#a09888;margin-bottom:24px}
+  .body{color:#5a5550;line-height:1.8;font-size:15px}
+  .body h4{font-size:16px;font-weight:700;color:#2d2a26;margin:24px 0 8px}
+  .body p{margin-bottom:14px}
+  .body code{background:#F3F0EB;padding:2px 6px;border-radius:4px;font-size:13px;color:#C4613A}
+  .body strong{font-weight:700;color:#2d2a26}
+  .body .tbl{overflow-x:auto;margin:12px 0 18px}
+  .body table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+  .body th,.body td{border-bottom:1px solid #e4dfd8;padding:9px 10px;text-align:left;vertical-align:top}
+  .body th{background:#F3F0EB;color:#2d2a26;font-weight:700;font-size:13px;white-space:nowrap}
+  .body td strong{color:#C4613A}
+  .body .bars{margin:12px 0 6px}
+  .body .bar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}
+  .body .bar-label{width:96px;flex-shrink:0;color:#5a5550}
+  .body .bar-track{flex:1;background:#F3F0EB;border-radius:6px;height:14px;overflow:hidden}
+  .body .bar-fill{display:block;height:100%;background:#C4613A;border-radius:6px}
+  .body .bar-val{width:48px;flex-shrink:0;text-align:right;color:#2d2a26;font-weight:700}
+  .body .note{font-size:12px;color:#a09888;margin-bottom:18px}
+  .tags{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{background:#F3F0EB;color:#a09888;padding:4px 12px;border-radius:20px;font-size:12px}
+  .related{margin-top:36px;padding-top:28px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550;line-height:1.8}
+  .related b{color:#2d2a26;font-weight:700}
+  .related a{color:#C4613A;text-decoration:none;font-weight:500}
+  .related a:hover{text-decoration:underline}
+  .back{display:inline-block;margin-top:32px;color:#C4613A;text-decoration:none;font-size:14px;font-weight:700}
+  .back:hover{text-decoration:underline}
+  .added-date{margin-top:20px;text-align:right;font-size:11px;color:#a09888}
+  .site-footer{max-width:720px;width:100%;margin:28px auto 0;text-align:center;font-size:13px;color:#a09888;line-height:1.9}
+  .site-footer a{color:#a09888;text-decoration:none}
+  .site-footer a:hover{color:#C4613A}
+  .site-footer .copy{margin-top:6px;font-size:11px;color:#b8b0a4}
+  .topnav{max-width:720px;width:100%;display:flex;align-items:center;gap:16px;margin-bottom:20px}
+  .topnav-logo{font-size:20px;font-weight:900;color:#C4613A;text-decoration:none}
+  .topnav-links{margin-left:auto;display:flex;gap:14px}
+  .topnav-links a{font-size:13px;color:#a09888;text-decoration:none}
+  .topnav-links a:hover{color:#C4613A}
+  .refs{margin-top:32px;padding-top:24px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550}
+  .refs b{color:#2d2a26;font-weight:700;display:block;margin-bottom:10px}
+  .refs ul{margin:0;padding:0;list-style:none}
+  .refs li{margin-bottom:8px;line-height:1.6}
+  .refs a{color:#C4613A;text-decoration:none}
+  .refs a:hover{text-decoration:underline}
+  .ref-type{font-size:11px;color:#a09888;margin-left:6px}
+  .videos{margin-top:28px}
+  .videos b{color:#2d2a26;font-weight:700;display:block;margin-bottom:12px;font-size:14px}
+  .video-list{display:flex;flex-direction:column;gap:12px}
+  .video-item{display:flex;align-items:center;gap:12px;text-decoration:none;color:#5a5550}
+  .video-item img{border-radius:8px;flex-shrink:0;width:160px;height:90px;object-fit:cover}
+  .video-item span{font-size:14px;line-height:1.5}
+  .video-item:hover span{color:#C4613A}
+  @media(max-width:768px){.video-item img{width:120px;height:68px}}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <a class="topnav-logo" href="https://aiwiki.work/">AI Wiki</a>
+  <nav class="topnav-links">
+    <a href="https://aiwiki.work/">홈</a>
+    <a href="https://aiwiki.work/c/tooling.html">도구</a>
+    <a href="https://aiwiki.work/about.html">소개</a>
+  </nav>
+</header>
+<div class="wrap">
+  <div class="cat">도구</div>
+  <h1>패스트 애니씽</h1>
+  <div class="en">fast-anything (Port Only the Slow 5% to Rust)</div>
+  <div class="body"><p>앱 전체를 Rust로 다시 짜지 않고, 프로파일링으로 찾은 <strong>느린 함수 몇 개만</strong> 코딩 에이전트가 Rust로 옮기게 하는 오픈소스 CLI다. 옮긴 코드는 <strong>실제로 기록한 호출과 결과가 똑같을 때만</strong> 켜진다. Python·Node·Ruby 같은 언어로 짠 앱에서 CPU를 많이 쓰는 구간이 분명할 때 쓴다.</p><div class="tbl"><table><tr><th>방식</th><th>옮기는 범위</th><th>부담</th></tr><tr><td>앱 전체 Rust 재작성</td><td>모든 코드</td><td>몇 달 작업, 긴 컴파일</td></tr><tr><td><strong>fast-anything</strong></td><td>가장 느린 함수만</td><td><strong>함수 하나씩, 언제든 되돌림</strong></td></tr></table></div><p>MIT 라이선스로 공개됐다. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R을 지원하고, 에이전트로는 Claude Code, Codex, 또는 표준 입력으로 프롬프트를 받는 아무 명령이나 붙일 수 있다.</p><h4>평소 실행 명령 앞에 한 줄만 붙인다</h4><p><code>npm i -g @el4cteo/fast-anything</code>(또는 <code>cargo install fast-anything</code>)로 설치하고, <code>fast-anything doctor</code>로 앱 런타임과 Rust 툴체인이 준비됐는지 확인한다. 그다음 <code>fast-anything go --agent claude -- python app.py</code>처럼 평소 앱을 실행하는 명령을 뒤에 붙이면 된다.</p><div class="tbl"><table><tr><th>명령</th><th>하는 일</th></tr><tr><td><code>scan</code></td><td>앱을 돌려 시간과 옮기기 쉬운 정도로 함수 순위를 매김</td></tr><tr><td><code>verify</code></td><td>Rust 버전을 빌드하고 기록한 호출을 다시 돌려 비교</td></tr><tr><td><code>enable</code> / <code>disable</code></td><td>Rust 버전 켜기·끄기</td></tr><tr><td><code>bench</code> / <code>report</code></td><td>앱 전체 시간 측정, PR에 붙일 보고서 작성</td></tr></table></div><h4>결과가 같다는 게 확인돼야 켜진다</h4><p>원래 앱에서 실제 호출을 최대 500개 기록하고, NaN·빈 값·비ASCII 문자 같은 경계 사례는 원래 코드가 낸 답을 정답으로 삼는다. 다섯 번째 호출마다 하나씩은 에이전트에게 보여 주지 않아서, 본 예시만 맞추는 꼼수를 막는다. 모든 경우가 맞아야 켜지고, 호출당 더 느리면 꺼진 채로 남는다. 문제가 생기면 <code>FAST_ANYTHING_DISABLE=1</code>로 언제든 원래 코드를 돌린다.</p><h4>안쪽 함수가 아니라 바깥 루프를 옮긴다</h4><p>수백만 번 불리는 작은 함수를 옮기면 언어를 오가는 비용 때문에 효과가 줄어든다. 그래서 가능한 한 바깥 루프를 옮겨 Rust로 한 번만 넘어가게 한다. README의 Python 예시는 안쪽 함수만 옮겼을 때 35배, 바깥 루프를 옮겼을 때 116배였다.</p><div class="bars"><div class="bar"><span class="bar-label">Python</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-val">116배</span></div><div class="bar"><span class="bar-label">PHP</span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-val">55배</span></div><div class="bar"><span class="bar-label">Go</span><span class="bar-track"><span class="bar-fill" style="width:18%"></span></span><span class="bar-val">21배</span></div></div><p class="note">퍼지 중복 제거 같은 예제 기준, 개발자가 12스레드 PC에서 잰 수치다. Rust 버전은 멀티스레드라 코어 수에 따라 결과가 달라진다.</p><h4>I/O가 느린 앱에는 맞지 않는다</h4><p>입출력이나 전역 상태가 없는, 순수한 데이터만 받는 결정적 함수만 옮긴다. 시간이 네트워크나 디스크에서 새는 앱이라면 효과가 없다. 나온 지 얼마 안 돼 매일 새 버전이 나오므로 사용법이 바뀔 수 있다.</p><h4>사람들은 주로 이렇게 쓴다</h4><div class="tbl"><table><tr><th>어디서</th><th>어떻게 쓰나</th></tr><tr><td>Claude Code·Codex</td><td>플러그인으로 붙여 에이전트가 TASK.md를 받아 함수 하나를 Rust로 옮김</td></tr><tr><td>MCP 지원 에이전트</td><td>MCP 서버로 연결해 스캔·검증 도구를 에이전트가 직접 호출</td></tr><tr><td>느린 배치 스크립트</td><td><code>scan</code>으로 순위를 보고 CPU를 잡아먹는 데이터 처리 함수 하나만 먼저 옮겨 봄</td></tr></table></div></div>
+  <div class="tags"><span>#Rust</span><span>#성능 최적화</span><span>#코딩 에이전트</span><span>#프로파일링</span></div>
+  <div class="related"><b>관련 키워드</b> <a href="https://aiwiki.work/k/claude-code.html">클로드 코드</a>, <a href="https://aiwiki.work/k/codex.html">코덱스</a>, <a href="https://aiwiki.work/k/mcp.html">MCP</a>, <a href="https://aiwiki.work/k/ai-coding.html">AI 코딩 어시스턴트</a>, <a href="https://aiwiki.work/k/code-generation.html">코드 생성</a>, <a href="https://aiwiki.work/k/latency-optimization.html">레이턴시 최적화</a></div>
+  <div class="refs"><b>참고 자료</b><ul><li><a href="https://github.com/el4cteo/Fast-Anything" target="_blank" rel="nofollow noopener">GitHub - EL4CTEO/fast-anything</a> <span class="ref-type">공식</span></li><li><a href="https://explainx.ai/blog/fast-anything-port-hot-functions-rust-coding-agent-verified-replay-2026" target="_blank" rel="nofollow noopener">fast-anything: Rewrite the Slow 5% in Rust (116x Demo) | explainx.ai Blog</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://dev.to/frankchu/215x-on-rust-i-re-ran-fast-anythings-116x-benchmark-3m70" target="_blank" rel="nofollow noopener">215x on Rust: I re-ran fast-anything's 116x benchmark - DEV Community</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://daily.dev/posts/fast-anything-don-t-rewrite-it-in-rust-rewrite-the-5-that-s-slow-4cjetdxux" target="_blank" rel="nofollow noopener">Fast-Anything: Don't rewrite it in Rust. Rewrite the 5% that's slow (daily.dev)</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://medevel.com/fast-anything-dont-rewrite-your-app-in-rust-rewrite-the-5-thats-slow" target="_blank" rel="nofollow noopener">fast-anything: Don't Rewrite Your App in Rust, Rewrite the 5% That's Slow (Medevel)</a> <span class="ref-type">튜토리얼</span></li></ul></div>
+  <div class="videos"><b>관련 영상</b><div class="video-list"><a class="video-item" href="https://www.youtube.com/watch?v=M96RGddn3NA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/M96RGddn3NA/mqdefault.jpg" alt="fast-anything: rewrite only the slow 5% of your app in Rust" loading="lazy" width="160" height="90"><span>fast-anything: rewrite only the slow 5% of your app in Rust</span></a><a class="video-item" href="https://www.youtube.com/watch?v=ZXM7ZRBXiG8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ZXM7ZRBXiG8/mqdefault.jpg" alt="fast-anything: port only the slow 5% to Rust | Amane's Tool Notes" loading="lazy" width="160" height="90"><span>fast-anything: port only the slow 5% to Rust | Amane's Tool Notes</span></a><a class="video-item" href="https://www.youtube.com/watch?v=4BkkCzisra8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/4BkkCzisra8/mqdefault.jpg" alt="앱 전체를 Rust로? 느린 5%만? Rust Anything vs fast-anything" loading="lazy" width="160" height="90"><span>앱 전체를 Rust로? 느린 5%만? Rust Anything vs fast-anything</span></a></div></div>
+  <a class="back" href="https://aiwiki.work/#fast-anything">← AI Wiki에서 더 보기</a>
+  <div class="added-date">updated at 2026-12-06</div>
+</div>
+<footer class="site-footer">
+  <a href="https://aiwiki.work/">홈</a> · <a href="https://aiwiki.work/about.html">소개</a> · <a href="https://aiwiki.work/privacy.html">개인정보처리방침</a> · <a href="https://aiwiki.work/contact.html">문의</a> · <a href="https://aiwiki.work/updates.html">업데이트 기록</a>
+  <div class="copy">© 2026 AI Wiki · aiwiki.work</div>
+</footer>
+</body>
+</html>
