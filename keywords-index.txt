@@ -441,3 +441,8 @@ fast-anything	패스트 애니씽	fast-anything (Port Only the Slow 5% to Rust)	
 gemini-4-neon	제미나이 4 네온	Gemini 4 Neon (Google)	model
 gpt-6-2-astra	GPT-6.2 아스트라	GPT-6.2 Astra (OpenAI)	model
 claude-fable-5-2	클로드 페이블 5.2	Claude Fable 5.2 (Anthropic)	model
+qwen4-max	큐원4 맥스	Qwen4 Max (Alibaba)	model
+minimax-m4	미니맥스 M4	MiniMax M4 (MiniMax)	model
+amazon-ergo	아마존 에르고	Amazon Ergo (Open-Weights MoE)	model
+qwen4-35b-a3b	큐원4 35B A3B	Qwen4-35B-A3B (Alibaba)	model
+glm-5-4	GLM 5.4	GLM 5.4 (Z.ai, Loop Transformer)	model

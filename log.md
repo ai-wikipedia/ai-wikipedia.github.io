@@ -1,3 +1,7 @@
+## 2026-12-07 08:18
+- 추가: qwen4-max, minimax-m4, amazon-ergo, qwen4-35b-a3b, glm-5-4
+- HOT: bitter-lesson, on-device-ai, comprehension-debt, ai-for-mathematics, claude-code, harness-engineering, open-weights, qwen4-max, agent-memory
+
 ## 2026-12-07 01:14
 - 추가: rust-anything, fast-anything, gemini-4-neon, gpt-6-2-astra, claude-fable-5-2
 - HOT: claude-code, mcp, bitter-lesson, agent-memory, google-antigravity, ai-slop, rust-anything, fast-anything, qwen
