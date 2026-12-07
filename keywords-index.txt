@@ -446,3 +446,6 @@ minimax-m4	미니맥스 M4	MiniMax M4 (MiniMax)	model
 amazon-ergo	아마존 에르고	Amazon Ergo (Open-Weights MoE)	model
 qwen4-35b-a3b	큐원4 35B A3B	Qwen4-35B-A3B (Alibaba)	model
 glm-5-4	GLM 5.4	GLM 5.4 (Z.ai, Loop Transformer)	model
+unsloth	언슬로스	Unsloth (Fast Local Fine-Tuning and Inference)	tooling
+blender-mcp	블렌더 MCP	Blender MCP (Headless 3D Engines for AI Agents)	tooling
+agent-skill-pqc-migration	양자내성암호 전환	Post-Quantum Cryptography Migration	safety

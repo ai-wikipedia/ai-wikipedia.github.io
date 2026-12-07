@@ -1,3 +1,7 @@
+## 2026-12-08 08:04
+- 추가: unsloth, blender-mcp, agent-skill-pqc-migration
+- HOT: bitter-lesson, agent-memory, open-weights, minimax-m4, qwen4-35b-a3b, amazon-ergo, ai-for-mathematics, harness-engineering
+
 ## 2026-12-07 08:18
 - 추가: qwen4-max, minimax-m4, amazon-ergo, qwen4-35b-a3b, glm-5-4
 - HOT: bitter-lesson, on-device-ai, comprehension-debt, ai-for-mathematics, claude-code, harness-engineering, open-weights, qwen4-max, agent-memory
