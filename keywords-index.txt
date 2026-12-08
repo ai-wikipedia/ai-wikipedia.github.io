@@ -449,3 +449,7 @@ glm-5-4	GLM 5.4	GLM 5.4 (Z.ai, Loop Transformer)	model
 unsloth	언슬로스	Unsloth (Fast Local Fine-Tuning and Inference)	tooling
 blender-mcp	블렌더 MCP	Blender MCP (Headless 3D Engines for AI Agents)	tooling
 agent-skill-pqc-migration	양자내성암호 전환	Post-Quantum Cryptography Migration	safety
+nano-banana-3	나노 바나나 3	Nano Banana 3 (Google)	application
+game-anything	게임 애니씽	Game-Anything (Learn Anything by Playing AI-Built Games)	application
+gated-deltanet	게이티드 델타넷	Gated DeltaNet (Linear Attention)	model
+nanolize	나노라이즈	Nanolize (Agent-Driven Repository Shrinking)	tooling

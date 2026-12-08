@@ -1,3 +1,7 @@
+## 2026-12-09 08:04
+- 추가: nano-banana-3, game-anything, gated-deltanet, nanolize
+- HOT: harness-engineering, bitter-lesson, agent-memory, mcp-code-mode, fast-anything, agent-skill-pqc-migration, minimax-m4, qwen4-35b-a3b, sandboxing
+
 ## 2026-12-08 08:04
 - 추가: unsloth, blender-mcp, agent-skill-pqc-migration
 - HOT: bitter-lesson, agent-memory, open-weights, minimax-m4, qwen4-35b-a3b, amazon-ergo, ai-for-mathematics, harness-engineering
