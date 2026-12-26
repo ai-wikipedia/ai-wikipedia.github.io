@@ -1,3 +1,7 @@
+## 2026-12-27 08:02
+- 추가: mistral-5, gemini-helium, gemini-decision-2, neutrino-2, kimi-k3-2-flash
+- HOT: open-model-regulation-fight, ai-safeguards-overrefusal, claude-opus-5-6, on-device-ai, abliteration, mechanistic-interpretability
+
 ## 2026-12-26 15:36
 - 추가: openai-skydive, claude-opus-5-6, gpt-6-3-astra, open-model-regulation-fight, ai-safeguards-overrefusal
 - HOT: openai-skydive, claude-opus-5-6, gpt-6-3-astra, open-weights, guardrail, inkling, sandboxing
