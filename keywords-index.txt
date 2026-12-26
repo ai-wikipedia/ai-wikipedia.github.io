@@ -453,3 +453,8 @@ nano-banana-3	나노 바나나 3	Nano Banana 3 (Google)	application
 game-anything	게임 애니씽	Game-Anything (Learn Anything by Playing AI-Built Games)	application
 gated-deltanet	게이티드 델타넷	Gated DeltaNet (Linear Attention)	model
 nanolize	나노라이즈	Nanolize (Agent-Driven Repository Shrinking)	tooling
+openai-skydive	오픈AI 스카이다이브	OpenAI Skydive (Voice Computer-Use Agent)	agent
+claude-opus-5-6	클로드 오퍼스 5.6	Claude Opus 5.6 (Anthropic)	model
+gpt-6-3-astra	GPT-6.3 아스트라	GPT-6.3 Astra (OpenAI)	model
+open-model-regulation-fight	오픈 모델 규제 논쟁	Open-Weight Model Regulation Debate (TRACE Act)	safety
+ai-safeguards-overrefusal	안전장치 과잉 거부	AI Safeguard Over-Refusal	safety

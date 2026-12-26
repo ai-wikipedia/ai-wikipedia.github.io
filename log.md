@@ -1,3 +1,7 @@
+## 2026-12-26 15:36
+- 추가: openai-skydive, claude-opus-5-6, gpt-6-3-astra, open-model-regulation-fight, ai-safeguards-overrefusal
+- HOT: openai-skydive, claude-opus-5-6, gpt-6-3-astra, open-weights, guardrail, inkling, sandboxing
+
 ## 2026-12-09 08:04
 - 추가: nano-banana-3, game-anything, gated-deltanet, nanolize
 - HOT: harness-engineering, bitter-lesson, agent-memory, mcp-code-mode, fast-anything, agent-skill-pqc-migration, minimax-m4, qwen4-35b-a3b, sandboxing
