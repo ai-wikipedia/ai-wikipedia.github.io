@@ -1,3 +1,7 @@
+## 2026-12-28 08:29
+- 추가: opencode, llama-cpp, llm-sycophancy, loop-sandbox-isolation, prefill-decode-disaggregation
+- HOT: open-model-regulation-fight, open-weights, on-device-ai, llm-sycophancy, ai-chip, openai-skydive, prefill-decode-disaggregation
+
 ## 2026-12-27 08:02
 - 추가: mistral-5, gemini-helium, gemini-decision-2, neutrino-2, kimi-k3-2-flash
 - HOT: open-model-regulation-fight, ai-safeguards-overrefusal, claude-opus-5-6, on-device-ai, abliteration, mechanistic-interpretability

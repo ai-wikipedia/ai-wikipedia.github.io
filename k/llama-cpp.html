@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7817461938422229" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-7817461938422229">
+<title>라마.cpp란? (llama.cpp) — AI Wiki</title>
+<meta name="description" content="라마.cpp란? 공개된 AI 모델을 내 컴퓨터에서 직접 돌리는 오픈소스 실행 엔진이다. 고성능 GPU가 없는 노트북에서 모델을 써 보거나, 데이터를 밖으로 보내지 않고 API 비용 없이 AI를 쓰고 싶을 때 고른다.">
+<meta name="keywords" content="라마.cpp, llama.cpp (Local LLM Inference Engine), 로컬 LLM, 추론 엔진, GGUF, 오픈소스, AI 용어">
+<meta property="og:type" content="article">
+<meta property="og:title" content="라마.cpp란? (llama.cpp) — AI Wiki">
+<meta property="og:description" content="라마.cpp란? 공개된 AI 모델을 내 컴퓨터에서 직접 돌리는 오픈소스 실행 엔진이다. 고성능 GPU가 없는 노트북에서 모델을 써 보거나, 데이터를 밖으로 보내지 않고 API 비용 없이 AI를 쓰고 싶을 때 고른다.">
+<meta property="og:url" content="https://aiwiki.work/k/llama-cpp.html">
+<meta property="og:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:site_name" content="AI Wiki">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="라마.cpp란? (llama.cpp) — AI Wiki">
+<meta name="twitter:description" content="라마.cpp란? 공개된 AI 모델을 내 컴퓨터에서 직접 돌리는 오픈소스 실행 엔진이다. 고성능 GPU가 없는 노트북에서 모델을 써 보거나, 데이터를 밖으로 보내지 않고 API 비용 없이 AI를 쓰고 싶을 때 고른다.">
+<meta name="twitter:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<link rel="canonical" href="https://aiwiki.work/k/llama-cpp.html">
+<link rel="alternate" hreflang="ko" href="https://aiwiki.work/k/llama-cpp.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "라마.cpp",
+  "alternateName": "llama.cpp (Local LLM Inference Engine)",
+  "description": "공개된 AI 모델을 내 컴퓨터에서 직접 돌리는 오픈소스 실행 엔진이다. 고성능 GPU가 없는 노트북에서 모델을 써 보거나, 데이터를 밖으로 보내지 않고 API 비용 없이 AI를 쓰고 싶을 때 고른다.",
+  "url": "https://aiwiki.work/k/llama-cpp.html",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "AI Wiki",
+      "item": "https://aiwiki.work/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "인프라",
+      "item": "https://aiwiki.work/c/infra.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "라마.cpp",
+      "item": "https://aiwiki.work/k/llama-cpp.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "라마.cpp (llama.cpp)",
+  "description": "공개된 AI 모델을 내 컴퓨터에서 직접 돌리는 오픈소스 실행 엔진이다. 고성능 GPU가 없는 노트북에서 모델을 써 보거나, 데이터를 밖으로 보내지 않고 API 비용 없이 AI를 쓰고 싶을 때 고른다.",
+  "url": "https://aiwiki.work/k/llama-cpp.html",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Wiki"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://aiwiki.work/k/llama-cpp.html"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Noto Sans KR',sans-serif;background:#F3F0EB;color:#4a4540;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:40px 20px}
+  .wrap{max-width:720px;width:100%;background:#fff;border-radius:16px;padding:48px 40px;border:1px solid #e4dfd8}
+  .cat{font-size:11px;color:#a09888;margin-bottom:8px}
+  h1{font-size:30px;font-weight:900;color:#2d2a26;margin-bottom:4px}
+  .en{font-size:13px;color:#a09888;margin-bottom:24px}
+  .body{color:#5a5550;line-height:1.8;font-size:15px}
+  .body h4{font-size:16px;font-weight:700;color:#2d2a26;margin:24px 0 8px}
+  .body p{margin-bottom:14px}
+  .body code{background:#F3F0EB;padding:2px 6px;border-radius:4px;font-size:13px;color:#C4613A}
+  .body strong{font-weight:700;color:#2d2a26}
+  .body .tbl{overflow-x:auto;margin:12px 0 18px}
+  .body table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+  .body th,.body td{border-bottom:1px solid #e4dfd8;padding:9px 10px;text-align:left;vertical-align:top}
+  .body th{background:#F3F0EB;color:#2d2a26;font-weight:700;font-size:13px;white-space:nowrap}
+  .body td strong{color:#C4613A}
+  .body .bars{margin:12px 0 6px}
+  .body .bar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}
+  .body .bar-label{width:96px;flex-shrink:0;color:#5a5550}
+  .body .bar-track{flex:1;background:#F3F0EB;border-radius:6px;height:14px;overflow:hidden}
+  .body .bar-fill{display:block;height:100%;background:#C4613A;border-radius:6px}
+  .body .bar-val{width:48px;flex-shrink:0;text-align:right;color:#2d2a26;font-weight:700}
+  .body .note{font-size:12px;color:#a09888;margin-bottom:18px}
+  .tags{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{background:#F3F0EB;color:#a09888;padding:4px 12px;border-radius:20px;font-size:12px}
+  .related{margin-top:36px;padding-top:28px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550;line-height:1.8}
+  .related b{color:#2d2a26;font-weight:700}
+  .related a{color:#C4613A;text-decoration:none;font-weight:500}
+  .related a:hover{text-decoration:underline}
+  .back{display:inline-block;margin-top:32px;color:#C4613A;text-decoration:none;font-size:14px;font-weight:700}
+  .back:hover{text-decoration:underline}
+  .added-date{margin-top:20px;text-align:right;font-size:11px;color:#a09888}
+  .site-footer{max-width:720px;width:100%;margin:28px auto 0;text-align:center;font-size:13px;color:#a09888;line-height:1.9}
+  .site-footer a{color:#a09888;text-decoration:none}
+  .site-footer a:hover{color:#C4613A}
+  .site-footer .copy{margin-top:6px;font-size:11px;color:#b8b0a4}
+  .topnav{max-width:720px;width:100%;display:flex;align-items:center;gap:16px;margin-bottom:20px}
+  .topnav-logo{font-size:20px;font-weight:900;color:#C4613A;text-decoration:none}
+  .topnav-links{margin-left:auto;display:flex;gap:14px}
+  .topnav-links a{font-size:13px;color:#a09888;text-decoration:none}
+  .topnav-links a:hover{color:#C4613A}
+  .refs{margin-top:32px;padding-top:24px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550}
+  .refs b{color:#2d2a26;font-weight:700;display:block;margin-bottom:10px}
+  .refs ul{margin:0;padding:0;list-style:none}
+  .refs li{margin-bottom:8px;line-height:1.6}
+  .refs a{color:#C4613A;text-decoration:none}
+  .refs a:hover{text-decoration:underline}
+  .ref-type{font-size:11px;color:#a09888;margin-left:6px}
+  .videos{margin-top:28px}
+  .videos b{color:#2d2a26;font-weight:700;display:block;margin-bottom:12px;font-size:14px}
+  .video-list{display:flex;flex-direction:column;gap:12px}
+  .video-item{display:flex;align-items:center;gap:12px;text-decoration:none;color:#5a5550}
+  .video-item img{border-radius:8px;flex-shrink:0;width:160px;height:90px;object-fit:cover}
+  .video-item span{font-size:14px;line-height:1.5}
+  .video-item:hover span{color:#C4613A}
+  @media(max-width:768px){.video-item img{width:120px;height:68px}}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <a class="topnav-logo" href="https://aiwiki.work/">AI Wiki</a>
+  <nav class="topnav-links">
+    <a href="https://aiwiki.work/">홈</a>
+    <a href="https://aiwiki.work/c/infra.html">인프라</a>
+    <a href="https://aiwiki.work/about.html">소개</a>
+  </nav>
+</header>
+<div class="wrap">
+  <div class="cat">인프라</div>
+  <h1>라마.cpp</h1>
+  <div class="en">llama.cpp (Local LLM Inference Engine)</div>
+  <div class="body"><p>공개된 AI 모델을 <strong>내 컴퓨터에서 직접 돌리는</strong> 오픈소스 실행 엔진이다. 고성능 GPU가 없는 노트북에서 모델을 써 보거나, 데이터를 밖으로 보내지 않고 <strong>API 비용 없이</strong> AI를 쓰고 싶을 때 고른다.</p><div class="tbl"><table><tr><th>도구</th><th>성격</th><th>이럴 때 고른다</th></tr><tr><td><strong>llama.cpp</strong></td><td>엔진 본체</td><td>설정을 직접 만지며 속도를 끌어내고 싶을 때</td></tr><tr><td>Ollama, LM Studio</td><td>엔진을 감싼 앱</td><td>설정 없이 편하게 시작하고 싶을 때</td></tr><tr><td>vLLM</td><td>서버용 엔진</td><td>많은 사용자가 몰리는 상용 서비스를 운영할 때</td></tr></table></div><p>Ollama나 LM Studio를 써 봤다면 이미 llama.cpp를 간접적으로 써 본 셈이다. Ollama를 거치지 않고 직접 부르면 처리 속도가 보통 10~20% 올라가지만, 그만큼 손수 맞출 설정이 많다.</p><h4>모델을 4분의 1로 줄여 메모리에 올린다</h4><p>큰 모델이 개인 PC에서 안 돌아가는 가장 큰 이유는 메모리다. llama.cpp는 모델 속 숫자를 덜 정밀하게 저장하는 <strong>양자화</strong>로 이 문제를 푼다. 품질을 조금 내주고 크기를 크게 줄이는 방식이다.</p><div class="bars"><div class="bar"><span class="bar-label">16비트 원본</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-val">100%</span></div><div class="bar"><span class="bar-label">4비트 양자화</span><span class="bar-track"><span class="bar-fill" style="width:25%"></span></span><span class="bar-val">약 25%</span></div></div><p class="note">필요한 메모리의 상대 크기. 최대로 줄었을 때 기준이다.</p><p>모델은 GGUF라는 파일 하나로 받는다. 가중치와 설정, 토크나이저가 모두 들어 있어서 다른 모델로 바꿀 때도 파일만 갈아 끼우면 된다. 8B급 모델이라면 많은 사람이 기본으로 쓰는 <code>Q4_K_M</code> 버전부터 받아 보면 무난하다.</p><h4>명령어 두 개면 시작할 수 있다</h4><p>GGUF 파일을 받은 뒤 용도에 맞는 명령을 실행한다. 혼자 시험해 볼 때는 터미널용을, 다른 프로그램과 연결할 때는 서버용을 쓴다.</p><div class="tbl"><table><tr><th>하고 싶은 일</th><th>명령어</th></tr><tr><td>터미널에서 바로 질문</td><td><code>llama-cli -m model.gguf -p "Hello"</code></td></tr><tr><td>웹 화면과 API 서버 열기</td><td><code>llama-server -m model.gguf --port 8080</code></td></tr><tr><td>계산을 GPU에 모두 맡기기</td><td>위 명령에 <code>-ngl 99</code> 추가</td></tr></table></div><p>서버를 켜고 브라우저에서 <code>http://localhost:8080</code>을 열면 채팅 화면이 나온다. API가 OpenAI와 같은 형식이라, 기존 코드는 접속 주소를 내 컴퓨터로 바꿔 연결하면 된다.</p><h4>느리거나 답이 이상하면 이것부터 본다</h4><p>GPU가 있는데도 느리다면 내 장치에 맞게 빌드했는지 먼저 확인한다. NVIDIA는 CUDA, 맥은 Metal, AMD는 ROCm을 쓴다. 답변 품질이 떨어진다면 지나치게 압축한 파일일 수 있으니 비트 수가 더 높은 버전으로 바꿔 비교해 본다.</p><h4>사람들은 주로 이렇게 쓴다</h4><div class="tbl"><table><tr><th>어디서</th><th>어떻게 쓰나</th></tr><tr><td>개인 노트북·PC</td><td>민감한 문서를 외부로 보내지 않고 로컬 모델에 질문</td></tr><tr><td>개발 환경</td><td>서버를 띄워 LangChain 같은 도구와 연결하고, 토큰 요금 없이 반복 시험</td></tr><tr><td>라즈베리파이 등 소형 기기</td><td>작은 모델을 양자화해 기기 안에서 바로 실행</td></tr><tr><td>로컬 AI 앱</td><td>Ollama, GPT4All처럼 앱 안쪽의 실행 엔진으로 탑재</td></tr></table></div></div>
+  <div class="tags"><span>#로컬 LLM</span><span>#추론 엔진</span><span>#GGUF</span><span>#오픈소스</span></div>
+  <div class="related"><b>관련 키워드</b> <a href="https://aiwiki.work/k/ollama.html">올라마</a>, <a href="https://aiwiki.work/k/llamafile.html">라마파일</a>, <a href="https://aiwiki.work/k/quantization.html">양자화</a>, <a href="https://aiwiki.work/k/vllm.html">vLLM</a>, <a href="https://aiwiki.work/k/on-device-ai.html">온디바이스 AI</a>, <a href="https://aiwiki.work/k/open-source-llm.html">오픈소스 LLM</a>, <a href="https://aiwiki.work/k/open-weights.html">오픈 웨이트</a>, <a href="https://aiwiki.work/k/inference-optimization.html">추론 최적화</a></div>
+  <div class="refs"><b>참고 자료</b><ul><li><a href="https://www.runlocalai.co/tools/llama-cpp" target="_blank" rel="nofollow noopener">llama.cpp — local AI tool review</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://daily.dev/posts/what-is-llama-cpp-the-llm-inference-engine-for-local-ai-hv6ebi9kp" target="_blank" rel="nofollow noopener">What Is Llama.cpp? The LLM Inference Engine for Local AI</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://agenticup.dev/posts/llama-cpp-local-llm-inference-guide" target="_blank" rel="nofollow noopener">llama.cpp: The local inference engine that changed how developers ship AI</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://www.cognitech.systems/blog/artificial-intelligence/local-generative-ai/entry/llm-inference-engines-serving-layers-desktop-apps" target="_blank" rel="nofollow noopener">What Are LLM Inference Engines?</a> <span class="ref-type">튜토리얼</span></li></ul></div>
+  <div class="videos"><b>관련 영상</b><div class="video-list"><a class="video-item" href="https://www.youtube.com/watch?v=P8m5eHAyrFM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/P8m5eHAyrFM/mqdefault.jpg" alt="What Is Llama.cpp? The LLM Inference Engine for Local AI" loading="lazy" width="160" height="90"><span>What Is Llama.cpp? The LLM Inference Engine for Local AI</span></a><a class="video-item" href="https://www.youtube.com/watch?v=0ujh7hfutq0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/0ujh7hfutq0/mqdefault.jpg" alt="Llama.cpp vs vLLM: Which Local LLM Engine Actually Scales?" loading="lazy" width="160" height="90"><span>Llama.cpp vs vLLM: Which Local LLM Engine Actually Scales?</span></a><a class="video-item" href="https://www.youtube.com/watch?v=R731a4VVqR0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/R731a4VVqR0/mqdefault.jpg" alt="GPU 성능을 최대로 활용하는 llama.cpp 완전 가이드 | 설치·KV캐시 양자화·멀티GPU 최적화 완전 정복" loading="lazy" width="160" height="90"><span>GPU 성능을 최대로 활용하는 llama.cpp 완전 가이드 | 설치·KV캐시 양자화·멀티GPU 최적화 완전 정복</span></a></div></div>
+  <a class="back" href="https://aiwiki.work/#llama-cpp">← AI Wiki에서 더 보기</a>
+  <div class="added-date">updated at 2026-12-27</div>
+</div>
+<footer class="site-footer">
+  <a href="https://aiwiki.work/">홈</a> · <a href="https://aiwiki.work/about.html">소개</a> · <a href="https://aiwiki.work/privacy.html">개인정보처리방침</a> · <a href="https://aiwiki.work/contact.html">문의</a> · <a href="https://aiwiki.work/updates.html">업데이트 기록</a>
+  <div class="copy">© 2026 AI Wiki · aiwiki.work</div>
+</footer>
+</body>
+</html>

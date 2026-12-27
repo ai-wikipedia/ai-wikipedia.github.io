@@ -463,3 +463,8 @@ gemini-helium	제미나이 헬륨	Gemini Helium (Google)	model
 gemini-decision-2	제미나이 디시전 2	Gemini Decision 2 (Google)	model
 neutrino-2	뉴트리노 2	Neutrino-2 (Fermion Research)	model
 kimi-k3-2-flash	키미 K3.2 플래시	Kimi K3.2 Flash (Moonshot AI)	model
+opencode	오픈코드	OpenCode (Open-Source AI Coding Agent)	tooling
+llama-cpp	라마.cpp	llama.cpp (Local LLM Inference Engine)	infra
+llm-sycophancy	AI 아첨 현상	LLM Sycophancy	safety
+loop-sandbox-isolation	에이전트 샌드박스 격리	Agent Sandbox Isolation (Firecracker vs gVisor)	agent
+prefill-decode-disaggregation	프리필-디코드 분리	Prefill-Decode Disaggregated Serving	infra

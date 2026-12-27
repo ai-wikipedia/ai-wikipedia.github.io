@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7817461938422229" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-7817461938422229">
+<title>프리필-디코드 분리란? (Prefill-Decode Disaggregated Serving) — AI Wiki</title>
+<meta name="description" content="프리필-디코드 분리란? LLM이 질문을 읽는 단계(프리필)와 답을 쓰는 단계(디코드)를 서로 다른 GPU에 나눠 맡기는 서빙 방식이다. 긴 문서를 넣은 요청 하나 때문에 다른 사용자의 답변이 끊기는 문제를 줄일 때 쓴다.">
+<meta name="keywords" content="프리필-디코드 분리, Prefill-Decode Disaggregated Serving, LLM 서빙, KV 캐시, 분산 추론, GPU, AI 용어">
+<meta property="og:type" content="article">
+<meta property="og:title" content="프리필-디코드 분리란? (Prefill-Decode Disaggregated Serving) — AI Wiki">
+<meta property="og:description" content="프리필-디코드 분리란? LLM이 질문을 읽는 단계(프리필)와 답을 쓰는 단계(디코드)를 서로 다른 GPU에 나눠 맡기는 서빙 방식이다. 긴 문서를 넣은 요청 하나 때문에 다른 사용자의 답변이 끊기는 문제를 줄일 때 쓴다.">
+<meta property="og:url" content="https://aiwiki.work/k/prefill-decode-disaggregation.html">
+<meta property="og:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:site_name" content="AI Wiki">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="프리필-디코드 분리란? (Prefill-Decode Disaggregated Serving) — AI Wiki">
+<meta name="twitter:description" content="프리필-디코드 분리란? LLM이 질문을 읽는 단계(프리필)와 답을 쓰는 단계(디코드)를 서로 다른 GPU에 나눠 맡기는 서빙 방식이다. 긴 문서를 넣은 요청 하나 때문에 다른 사용자의 답변이 끊기는 문제를 줄일 때 쓴다.">
+<meta name="twitter:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<link rel="canonical" href="https://aiwiki.work/k/prefill-decode-disaggregation.html">
+<link rel="alternate" hreflang="ko" href="https://aiwiki.work/k/prefill-decode-disaggregation.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "프리필-디코드 분리",
+  "alternateName": "Prefill-Decode Disaggregated Serving",
+  "description": "LLM이 질문을 읽는 단계(프리필)와 답을 쓰는 단계(디코드)를 서로 다른 GPU에 나눠 맡기는 서빙 방식이다. 긴 문서를 넣은 요청 하나 때문에 다른 사용자의 답변이 끊기는 문제를 줄일 때 쓴다.",
+  "url": "https://aiwiki.work/k/prefill-decode-disaggregation.html",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "AI Wiki",
+      "item": "https://aiwiki.work/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "인프라",
+      "item": "https://aiwiki.work/c/infra.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "프리필-디코드 분리",
+      "item": "https://aiwiki.work/k/prefill-decode-disaggregation.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "프리필-디코드 분리 (Prefill-Decode Disaggregated Serving)",
+  "description": "LLM이 질문을 읽는 단계(프리필)와 답을 쓰는 단계(디코드)를 서로 다른 GPU에 나눠 맡기는 서빙 방식이다. 긴 문서를 넣은 요청 하나 때문에 다른 사용자의 답변이 끊기는 문제를 줄일 때 쓴다.",
+  "url": "https://aiwiki.work/k/prefill-decode-disaggregation.html",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Wiki"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://aiwiki.work/k/prefill-decode-disaggregation.html"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Noto Sans KR',sans-serif;background:#F3F0EB;color:#4a4540;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:40px 20px}
+  .wrap{max-width:720px;width:100%;background:#fff;border-radius:16px;padding:48px 40px;border:1px solid #e4dfd8}
+  .cat{font-size:11px;color:#a09888;margin-bottom:8px}
+  h1{font-size:30px;font-weight:900;color:#2d2a26;margin-bottom:4px}
+  .en{font-size:13px;color:#a09888;margin-bottom:24px}
+  .body{color:#5a5550;line-height:1.8;font-size:15px}
+  .body h4{font-size:16px;font-weight:700;color:#2d2a26;margin:24px 0 8px}
+  .body p{margin-bottom:14px}
+  .body code{background:#F3F0EB;padding:2px 6px;border-radius:4px;font-size:13px;color:#C4613A}
+  .body strong{font-weight:700;color:#2d2a26}
+  .body .tbl{overflow-x:auto;margin:12px 0 18px}
+  .body table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+  .body th,.body td{border-bottom:1px solid #e4dfd8;padding:9px 10px;text-align:left;vertical-align:top}
+  .body th{background:#F3F0EB;color:#2d2a26;font-weight:700;font-size:13px;white-space:nowrap}
+  .body td strong{color:#C4613A}
+  .body .bars{margin:12px 0 6px}
+  .body .bar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}
+  .body .bar-label{width:96px;flex-shrink:0;color:#5a5550}
+  .body .bar-track{flex:1;background:#F3F0EB;border-radius:6px;height:14px;overflow:hidden}
+  .body .bar-fill{display:block;height:100%;background:#C4613A;border-radius:6px}
+  .body .bar-val{width:48px;flex-shrink:0;text-align:right;color:#2d2a26;font-weight:700}
+  .body .note{font-size:12px;color:#a09888;margin-bottom:18px}
+  .tags{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{background:#F3F0EB;color:#a09888;padding:4px 12px;border-radius:20px;font-size:12px}
+  .related{margin-top:36px;padding-top:28px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550;line-height:1.8}
+  .related b{color:#2d2a26;font-weight:700}
+  .related a{color:#C4613A;text-decoration:none;font-weight:500}
+  .related a:hover{text-decoration:underline}
+  .back{display:inline-block;margin-top:32px;color:#C4613A;text-decoration:none;font-size:14px;font-weight:700}
+  .back:hover{text-decoration:underline}
+  .added-date{margin-top:20px;text-align:right;font-size:11px;color:#a09888}
+  .site-footer{max-width:720px;width:100%;margin:28px auto 0;text-align:center;font-size:13px;color:#a09888;line-height:1.9}
+  .site-footer a{color:#a09888;text-decoration:none}
+  .site-footer a:hover{color:#C4613A}
+  .site-footer .copy{margin-top:6px;font-size:11px;color:#b8b0a4}
+  .topnav{max-width:720px;width:100%;display:flex;align-items:center;gap:16px;margin-bottom:20px}
+  .topnav-logo{font-size:20px;font-weight:900;color:#C4613A;text-decoration:none}
+  .topnav-links{margin-left:auto;display:flex;gap:14px}
+  .topnav-links a{font-size:13px;color:#a09888;text-decoration:none}
+  .topnav-links a:hover{color:#C4613A}
+  .refs{margin-top:32px;padding-top:24px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550}
+  .refs b{color:#2d2a26;font-weight:700;display:block;margin-bottom:10px}
+  .refs ul{margin:0;padding:0;list-style:none}
+  .refs li{margin-bottom:8px;line-height:1.6}
+  .refs a{color:#C4613A;text-decoration:none}
+  .refs a:hover{text-decoration:underline}
+  .ref-type{font-size:11px;color:#a09888;margin-left:6px}
+  .videos{margin-top:28px}
+  .videos b{color:#2d2a26;font-weight:700;display:block;margin-bottom:12px;font-size:14px}
+  .video-list{display:flex;flex-direction:column;gap:12px}
+  .video-item{display:flex;align-items:center;gap:12px;text-decoration:none;color:#5a5550}
+  .video-item img{border-radius:8px;flex-shrink:0;width:160px;height:90px;object-fit:cover}
+  .video-item span{font-size:14px;line-height:1.5}
+  .video-item:hover span{color:#C4613A}
+  @media(max-width:768px){.video-item img{width:120px;height:68px}}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <a class="topnav-logo" href="https://aiwiki.work/">AI Wiki</a>
+  <nav class="topnav-links">
+    <a href="https://aiwiki.work/">홈</a>
+    <a href="https://aiwiki.work/c/infra.html">인프라</a>
+    <a href="https://aiwiki.work/about.html">소개</a>
+  </nav>
+</header>
+<div class="wrap">
+  <div class="cat">인프라</div>
+  <h1>프리필-디코드 분리</h1>
+  <div class="en">Prefill-Decode Disaggregated Serving</div>
+  <div class="body"><p>LLM이 질문을 읽는 단계(프리필)와 답을 쓰는 단계(디코드)를 <strong>서로 다른 GPU에 나눠 맡기는</strong> 서빙 방식이다. 긴 문서를 넣은 요청 하나 때문에 <strong>다른 사용자의 답변이 끊기는 문제</strong>를 줄일 때 쓴다.</p><div class="tbl"><table><tr><th>구분</th><th>프리필</th><th>디코드</th></tr><tr><td>하는 일</td><td>입력 전체를 한 번에 읽는다</td><td>답을 한 토큰씩 만든다</td></tr><tr><td>속도를 막는 것</td><td>연산 성능</td><td>메모리 대역폭</td></tr><tr><td>사용자가 느끼는 것</td><td>첫 글자가 뜨기까지의 시간</td><td>글자가 이어지는 속도</td></tr><tr><td>어울리는 GPU</td><td>연산이 빠른 GPU</td><td>메모리가 넉넉하고 대역폭이 넓은 GPU</td></tr></table></div><h4>같은 GPU에 두면 서로 발목을 잡는다</h4><p>한 GPU가 두 일을 다 하면, 긴 프롬프트가 들어올 때마다 답변을 쓰던 작업이 느려진다. 반대로 답변을 먼저 챙기면 새 요청의 첫 글자가 늦게 뜬다. 프롬프트를 잘게 쪼개 끼워 넣는 청크 프리필도 이 방해를 줄일 뿐 없애지는 못한다.</p><p>둘을 나누면 답변 속도가 고르게 유지되고, 배치 크기나 GPU 종류도 단계마다 따로 고를 수 있다.</p><h4>핵심은 KV 캐시를 빨리 넘기는 것</h4><p>프리필 GPU는 입력을 읽은 결과를 KV 캐시로 만들고, 디코드 GPU는 이를 받아 답을 이어 쓴다. 이 캐시는 용량이 커서 보통 RDMA나 NVLink 같은 고속 연결로 보낸다. <strong>전송이 느리면 나눈 효과도 줄어든다.</strong></p><p>vLLM의 MORI-IO 커넥터는 넘기는 방식을 두 가지로 제공한다.</p><div class="tbl"><table><tr><th>방식</th><th>동작</th></tr><tr><td>읽기 모드</td><td>프리필이 끝난 뒤 디코드가 캐시를 가져온다</td></tr><tr><td>쓰기 모드</td><td>프리필이 층을 계산할 때마다 바로 밀어 넣어, 끝나자마자 답을 쓰기 시작한다</td></tr></table></div><h4>GPU 비율은 입력과 출력 길이로 정한다</h4><p>직접 구성한다면 vLLM으로 프리필용과 디코드용 인스턴스를 따로 띄우고, 앞단 프록시가 요청을 차례로 넘기게 한다. Ray Serve에서는 <code>PDPrefillServer</code>와 <code>PDDecodeServer</code>를 배포해 각각 늘리고 줄인다.</p><div class="tbl"><table><tr><th>요청의 모양</th><th>더 늘릴 쪽</th></tr><tr><td>입력이 길고 답이 짧다 (문서 요약, RAG)</td><td>프리필</td></tr><tr><td>입력이 짧고 답이 길다 (대화, 글쓰기)</td><td>디코드</td></tr></table></div><h4>나누면 관리할 것도 늘어난다</h4><p>요청의 모양이 하루 중에도 바뀌면 고정 비율로는 한쪽이 놀고 다른 쪽이 막힌다. 그래서 두 묶음의 대기열과 사용률을 따로 봐야 한다. 캐시 전송 실패나 두 묶음의 버전 불일치도 새로 생기는 장애 원인이다.</p><h4>주로 이런 곳에서 쓴다</h4><div class="tbl"><table><tr><th>어디서</th><th>어떻게 쓰나</th></tr><tr><td>대규모 챗봇</td><td>긴 문서를 올린 요청이 몰려도 다른 사용자의 답변이 끊기지 않게 한다</td></tr><tr><td>쿠버네티스 추론 클러스터</td><td>llm-d로 두 묶음을 따로 확장하고, 새 버전은 짝이 맞게 준비된 뒤 트래픽을 넘긴다</td></tr><tr><td>GPU 세대가 섞인 환경</td><td>H100은 프리필에, 구형 A100은 디코드에 배치해 함께 쓴다</td></tr></table></div></div>
+  <div class="tags"><span>#LLM 서빙</span><span>#KV 캐시</span><span>#분산 추론</span><span>#GPU</span></div>
+  <div class="related"><b>관련 키워드</b> <a href="https://aiwiki.work/k/kv-cache.html">KV 캐시</a>, <a href="https://aiwiki.work/k/model-serving.html">모델 서빙</a>, <a href="https://aiwiki.work/k/inference-optimization.html">추론 최적화</a>, <a href="https://aiwiki.work/k/vllm.html">vLLM</a>, <a href="https://aiwiki.work/k/continuous-batching.html">연속 배칭</a>, <a href="https://aiwiki.work/k/latency-optimization.html">레이턴시 최적화</a>, <a href="https://aiwiki.work/k/gpu-cluster.html">GPU 클러스터</a>, <a href="https://aiwiki.work/k/deepinfer.html">딥인퍼</a></div>
+  <div class="refs"><b>참고 자료</b><ul><li><a href="https://vllm.ai/blog/2026-04-07-moriio-kv-connector" target="_blank" rel="nofollow noopener">Next-Level Inference: Why Your Single-Node vLLM Setup Needs Prefill-Decode Disaggregation</a> <span class="ref-type">블로그</span></li><li><a href="https://docs.ray.io/en/master/serve/llm/architecture/serving-patterns/prefill-decode.html" target="_blank" rel="nofollow noopener">Prefill-decode disaggregation — Ray Docs</a> <span class="ref-type">공식</span></li><li><a href="https://froggydisk.github.io/books/llm-serving/distributed/disaggregation" target="_blank" rel="nofollow noopener">프리필과 디코드의 분리 - froggydisk</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://www.generalcompute.com/blog/disaggregated-prefill-and-decode" target="_blank" rel="nofollow noopener">Disaggregated Prefill and Decode (Splitwise / DistServe) - General Compute</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://prof.k-bigdata.kr/2026/10/28/llm-d-1-0-distributed-inference.html" target="_blank" rel="nofollow noopener">llm-d 1.0: 에이전트 시대의 분산 추론을 운영 가능한 서비스로 바꾸다</a> <span class="ref-type">튜토리얼</span></li></ul></div>
+  <div class="videos"><b>관련 영상</b><div class="video-list"><a class="video-item" href="https://www.youtube.com/watch?v=Bh-jlh5vlF0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Bh-jlh5vlF0/mqdefault.jpg" alt="DistServe: disaggregating prefill and decoding for goodput-optimized LLM inference" loading="lazy" width="160" height="90"><span>DistServe: disaggregating prefill and decoding for goodput-optimized LLM inference</span></a><a class="video-item" href="https://www.youtube.com/watch?v=1vEQ-LG4Ppc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1vEQ-LG4Ppc/mqdefault.jpg" alt="Prefill vs Decode explained in 60 seconds" loading="lazy" width="160" height="90"><span>Prefill vs Decode explained in 60 seconds</span></a><a class="video-item" href="https://www.youtube.com/watch?v=obl1dD8vQng" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/obl1dD8vQng/mqdefault.jpg" alt="GPU는 빠른데 AI 답변은 왜 느릴까?｜프리필과 디코드" loading="lazy" width="160" height="90"><span>GPU는 빠른데 AI 답변은 왜 느릴까?｜프리필과 디코드</span></a></div></div>
+  <a class="back" href="https://aiwiki.work/#prefill-decode-disaggregation">← AI Wiki에서 더 보기</a>
+  <div class="added-date">updated at 2026-12-27</div>
+</div>
+<footer class="site-footer">
+  <a href="https://aiwiki.work/">홈</a> · <a href="https://aiwiki.work/about.html">소개</a> · <a href="https://aiwiki.work/privacy.html">개인정보처리방침</a> · <a href="https://aiwiki.work/contact.html">문의</a> · <a href="https://aiwiki.work/updates.html">업데이트 기록</a>
+  <div class="copy">© 2026 AI Wiki · aiwiki.work</div>
+</footer>
+</body>
+</html>

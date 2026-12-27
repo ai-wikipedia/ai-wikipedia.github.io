@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7817461938422229" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-7817461938422229">
+<title>에이전트 샌드박스 격리란? (Agent Sandbox Isolation) — AI Wiki</title>
+<meta name="description" content="에이전트 샌드박스 격리란? AI 에이전트가 만든 코드를 돌릴 때 호스트 커널과 얼마나 떼어 놓을지 정하는 방식이다. 누가 넣었는지 모를 코드를 여러 고객이 함께 돌리면 Firecracker, 이미 쓰는 쿠버네티스에 격리만 한 겹 더하려면 gVisor를 먼저 검토한다.">
+<meta name="keywords" content="에이전트 샌드박스 격리, Agent Sandbox Isolation (Firecracker vs gVisor), 샌드박스, Firecracker, gVisor, 보안 격리, AI 용어">
+<meta property="og:type" content="article">
+<meta property="og:title" content="에이전트 샌드박스 격리란? (Agent Sandbox Isolation) — AI Wiki">
+<meta property="og:description" content="에이전트 샌드박스 격리란? AI 에이전트가 만든 코드를 돌릴 때 호스트 커널과 얼마나 떼어 놓을지 정하는 방식이다. 누가 넣었는지 모를 코드를 여러 고객이 함께 돌리면 Firecracker, 이미 쓰는 쿠버네티스에 격리만 한 겹 더하려면 gVisor를 먼저 검토한다.">
+<meta property="og:url" content="https://aiwiki.work/k/loop-sandbox-isolation.html">
+<meta property="og:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:site_name" content="AI Wiki">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="에이전트 샌드박스 격리란? (Agent Sandbox Isolation) — AI Wiki">
+<meta name="twitter:description" content="에이전트 샌드박스 격리란? AI 에이전트가 만든 코드를 돌릴 때 호스트 커널과 얼마나 떼어 놓을지 정하는 방식이다. 누가 넣었는지 모를 코드를 여러 고객이 함께 돌리면 Firecracker, 이미 쓰는 쿠버네티스에 격리만 한 겹 더하려면 gVisor를 먼저 검토한다.">
+<meta name="twitter:image" content="https://aiwiki.work/og-thumbnail.png?v=2">
+<link rel="canonical" href="https://aiwiki.work/k/loop-sandbox-isolation.html">
+<link rel="alternate" hreflang="ko" href="https://aiwiki.work/k/loop-sandbox-isolation.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "에이전트 샌드박스 격리",
+  "alternateName": "Agent Sandbox Isolation (Firecracker vs gVisor)",
+  "description": "AI 에이전트가 만든 코드를 돌릴 때 호스트 커널과 얼마나 떼어 놓을지 정하는 방식이다. 누가 넣었는지 모를 코드를 여러 고객이 함께 돌리면 Firecracker, 이미 쓰는 쿠버네티스에 격리만 한 겹 더하려면 gVisor를 먼저 검토한다.",
+  "url": "https://aiwiki.work/k/loop-sandbox-isolation.html",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "AI Wiki",
+      "item": "https://aiwiki.work/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "에이전트",
+      "item": "https://aiwiki.work/c/agent.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "에이전트 샌드박스 격리",
+      "item": "https://aiwiki.work/k/loop-sandbox-isolation.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "에이전트 샌드박스 격리 (Agent Sandbox Isolation)",
+  "description": "AI 에이전트가 만든 코드를 돌릴 때 호스트 커널과 얼마나 떼어 놓을지 정하는 방식이다. 누가 넣었는지 모를 코드를 여러 고객이 함께 돌리면 Firecracker, 이미 쓰는 쿠버네티스에 격리만 한 겹 더하려면 gVisor를 먼저 검토한다.",
+  "url": "https://aiwiki.work/k/loop-sandbox-isolation.html",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Wiki"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AI Wiki",
+    "url": "https://aiwiki.work/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://aiwiki.work/k/loop-sandbox-isolation.html"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Noto Sans KR',sans-serif;background:#F3F0EB;color:#4a4540;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:40px 20px}
+  .wrap{max-width:720px;width:100%;background:#fff;border-radius:16px;padding:48px 40px;border:1px solid #e4dfd8}
+  .cat{font-size:11px;color:#a09888;margin-bottom:8px}
+  h1{font-size:30px;font-weight:900;color:#2d2a26;margin-bottom:4px}
+  .en{font-size:13px;color:#a09888;margin-bottom:24px}
+  .body{color:#5a5550;line-height:1.8;font-size:15px}
+  .body h4{font-size:16px;font-weight:700;color:#2d2a26;margin:24px 0 8px}
+  .body p{margin-bottom:14px}
+  .body code{background:#F3F0EB;padding:2px 6px;border-radius:4px;font-size:13px;color:#C4613A}
+  .body strong{font-weight:700;color:#2d2a26}
+  .body .tbl{overflow-x:auto;margin:12px 0 18px}
+  .body table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+  .body th,.body td{border-bottom:1px solid #e4dfd8;padding:9px 10px;text-align:left;vertical-align:top}
+  .body th{background:#F3F0EB;color:#2d2a26;font-weight:700;font-size:13px;white-space:nowrap}
+  .body td strong{color:#C4613A}
+  .body .bars{margin:12px 0 6px}
+  .body .bar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}
+  .body .bar-label{width:96px;flex-shrink:0;color:#5a5550}
+  .body .bar-track{flex:1;background:#F3F0EB;border-radius:6px;height:14px;overflow:hidden}
+  .body .bar-fill{display:block;height:100%;background:#C4613A;border-radius:6px}
+  .body .bar-val{width:48px;flex-shrink:0;text-align:right;color:#2d2a26;font-weight:700}
+  .body .note{font-size:12px;color:#a09888;margin-bottom:18px}
+  .tags{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{background:#F3F0EB;color:#a09888;padding:4px 12px;border-radius:20px;font-size:12px}
+  .related{margin-top:36px;padding-top:28px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550;line-height:1.8}
+  .related b{color:#2d2a26;font-weight:700}
+  .related a{color:#C4613A;text-decoration:none;font-weight:500}
+  .related a:hover{text-decoration:underline}
+  .back{display:inline-block;margin-top:32px;color:#C4613A;text-decoration:none;font-size:14px;font-weight:700}
+  .back:hover{text-decoration:underline}
+  .added-date{margin-top:20px;text-align:right;font-size:11px;color:#a09888}
+  .site-footer{max-width:720px;width:100%;margin:28px auto 0;text-align:center;font-size:13px;color:#a09888;line-height:1.9}
+  .site-footer a{color:#a09888;text-decoration:none}
+  .site-footer a:hover{color:#C4613A}
+  .site-footer .copy{margin-top:6px;font-size:11px;color:#b8b0a4}
+  .topnav{max-width:720px;width:100%;display:flex;align-items:center;gap:16px;margin-bottom:20px}
+  .topnav-logo{font-size:20px;font-weight:900;color:#C4613A;text-decoration:none}
+  .topnav-links{margin-left:auto;display:flex;gap:14px}
+  .topnav-links a{font-size:13px;color:#a09888;text-decoration:none}
+  .topnav-links a:hover{color:#C4613A}
+  .refs{margin-top:32px;padding-top:24px;border-top:1px solid #e4dfd8;font-size:14px;color:#5a5550}
+  .refs b{color:#2d2a26;font-weight:700;display:block;margin-bottom:10px}
+  .refs ul{margin:0;padding:0;list-style:none}
+  .refs li{margin-bottom:8px;line-height:1.6}
+  .refs a{color:#C4613A;text-decoration:none}
+  .refs a:hover{text-decoration:underline}
+  .ref-type{font-size:11px;color:#a09888;margin-left:6px}
+  .videos{margin-top:28px}
+  .videos b{color:#2d2a26;font-weight:700;display:block;margin-bottom:12px;font-size:14px}
+  .video-list{display:flex;flex-direction:column;gap:12px}
+  .video-item{display:flex;align-items:center;gap:12px;text-decoration:none;color:#5a5550}
+  .video-item img{border-radius:8px;flex-shrink:0;width:160px;height:90px;object-fit:cover}
+  .video-item span{font-size:14px;line-height:1.5}
+  .video-item:hover span{color:#C4613A}
+  @media(max-width:768px){.video-item img{width:120px;height:68px}}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <a class="topnav-logo" href="https://aiwiki.work/">AI Wiki</a>
+  <nav class="topnav-links">
+    <a href="https://aiwiki.work/">홈</a>
+    <a href="https://aiwiki.work/c/agent.html">에이전트</a>
+    <a href="https://aiwiki.work/about.html">소개</a>
+  </nav>
+</header>
+<div class="wrap">
+  <div class="cat">에이전트</div>
+  <h1>에이전트 샌드박스 격리</h1>
+  <div class="en">Agent Sandbox Isolation (Firecracker vs gVisor)</div>
+  <div class="body"><p>AI 에이전트가 만든 코드를 돌릴 때 <strong>호스트 커널과 얼마나 떼어 놓을지</strong> 정하는 방식이다. 누가 넣었는지 모를 코드를 여러 고객이 함께 돌리면 Firecracker, 이미 쓰는 쿠버네티스에 <strong>격리만 한 겹 더하려면 gVisor</strong>를 먼저 검토한다.</p><div class="tbl"><table><tr><th>방식</th><th>코드가 만나는 커널</th><th>필요한 것</th><th>맞는 상황</th></tr><tr><td>일반 컨테이너</td><td>호스트 커널을 그대로 공유</td><td>컨테이너 환경</td><td>내가 믿는 코드</td></tr><tr><td><strong>gVisor</strong></td><td>중간에서 대신 응답하는 사용자 공간 커널</td><td>KVM 없이 가능</td><td>어느 정도 믿는 코드, 쿠버네티스</td></tr><tr><td><strong>Firecracker</strong></td><td>샌드박스마다 따로 있는 전용 커널</td><td>KVM(하드웨어 가상화)</td><td>믿을 수 없는 코드, 여러 고객이 함께 쓰는 서비스</td></tr></table></div><h4>벽을 세우는 위치가 다르다</h4><p>일반 컨테이너는 호스트 커널을 함께 쓰기 때문에, 커널에 취약점이 있으면 안쪽 코드가 밖으로 나올 수 있다. <strong>gVisor</strong>는 프로그램이 커널에 보내는 요청(시스템 호출)을 Sentry라는 중간 층이 받아 처리해 이 위험을 줄인다.</p><p><strong>Firecracker</strong>는 아예 작은 가상 머신을 하나씩 띄운다. 안에서 커널이 뚫려도 하드웨어 가상화라는 벽이 하나 더 남는다.</p><h4>코드 신뢰도와 서버 환경부터 따진다</h4><div class="tbl"><table><tr><th>내 상황</th><th>선택</th><th>이유</th></tr><tr><td>외부 사용자의 코드를 한 서버에서 실행</td><td>Firecracker</td><td>고객마다 커널이 분리된다</td></tr><tr><td>쿠버네티스를 이미 운영 중</td><td>gVisor</td><td><code>RuntimeClass</code>를 <code>gvisor</code>로 지정해 붙인다</td></tr><tr><td>KVM을 못 쓰거나 NVIDIA GPU가 필요</td><td>gVisor</td><td>KVM 없이 돌고 GPU도 지원한다</td></tr><tr><td>패키지 설치·컴파일이 많음</td><td>Firecracker</td><td>gVisor는 시스템 호출이 잦을수록 느려진다</td></tr></table></div><p>대신 Firecracker는 가상 머신을 띄우고 관리하는 부분을 직접 만들어야 한다. gVisor는 일부 시스템 호출을 지원하지 않으므로, 에이전트가 쓰는 도구가 안에서 제대로 도는지 먼저 확인한다.</p><h4>시작 속도는 직접 재 본다</h4><p>Firecracker의 부팅은 약 125ms로 알려져 있지만, gVisor의 시작 시간은 자료마다 크게 다르다. 짧은 작업을 계속 새로 띄운다면 실제 이미지로 재 보고, 느리면 샌드박스를 미리 띄워 두거나 스냅샷에서 복원한다. 한 번 띄워 오래 쓰는 작업이라면 시작 시간의 비중은 작다.</p><h4>격리만으로는 정보 유출을 못 막는다</h4><p>커널을 나눠도 샌드박스 안에 API 키가 있고 인터넷이 열려 있으면 정보는 빠져나간다. 외부 접속은 허용한 주소만 열고, 비밀 정보는 밖에 두거나 한 작업에만 쓰는 단기 토큰으로 넘긴다. 격리 엔진의 보안 패치를 제때 올리는 일도 필요하다. 엔진은 당일 고쳐졌는데 제품이 오래 반영하지 않은 사례가 있다.</p><h4>사람들은 주로 이렇게 쓴다</h4><div class="tbl"><table><tr><th>어디서</th><th>어떻게 쓰나</th></tr><tr><td>클라우드 코딩 에이전트</td><td>작업마다 새 컨테이너나 마이크로VM을 띄우고, 끝나면 버린다</td></tr><tr><td>사내 쿠버네티스</td><td>에이전트가 도는 파드에만 gVisor를 지정해 다른 서비스와 분리한다</td></tr><tr><td>개발자 노트북</td><td>둘 대신 운영체제 기능을 쓰기도 한다. Claude Code는 macOS에서 Seatbelt, 리눅스에서 bubblewrap으로 쓰기 범위를 제한한다</td></tr></table></div></div>
+  <div class="tags"><span>#샌드박스</span><span>#Firecracker</span><span>#gVisor</span><span>#보안 격리</span></div>
+  <div class="related"><b>관련 키워드</b> <a href="https://aiwiki.work/k/sandboxing.html">샌드박싱</a>, <a href="https://aiwiki.work/k/code-interpreter.html">코드 인터프리터</a>, <a href="https://aiwiki.work/k/ai-agent.html">AI 에이전트</a>, <a href="https://aiwiki.work/k/autonomous-agent.html">자율 에이전트</a>, <a href="https://aiwiki.work/k/background-agent.html">백그라운드 에이전트</a>, <a href="https://aiwiki.work/k/prompt-injection.html">프롬프트 인젝션</a>, <a href="https://aiwiki.work/k/guardrail.html">가드레일</a>, <a href="https://aiwiki.work/k/docker-agent.html">도커 에이전트</a></div>
+  <div class="refs"><b>참고 자료</b><ul><li><a href="https://bex.co/blog/2026/09/22/gvisor-vs-kata-vs-firecracker-agent-sandbox-isolation" target="_blank" rel="nofollow noopener">gVisor vs Kata vs Firecracker: Picking Sandbox Isolation for an Agent Layer on Shared Nodes</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://aiagentnews.io/stories/firecracker-vs-gvisor-for-ai-agent-sandboxes-e2b-compares-isolation-trade-offs.md" target="_blank" rel="nofollow noopener">Firecracker vs gVisor for AI Agent Sandboxes: E2B Compares Isolation Trade-offs</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://archil.com/article/what-isolation-do-agent-sandboxes-actually-use-firecracker-gvisor-and-containers-compared" target="_blank" rel="nofollow noopener">What isolation do agent sandboxes actually use? Firecracker, gVisor and containers compared</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://www.ultralytics.com/ko/glossary/agent-sandboxing" target="_blank" rel="nofollow noopener">에이전트 샌드박싱: AI 에이전트 실행 환경 격리 | Ultralytics</a> <span class="ref-type">튜토리얼</span></li><li><a href="https://blog.eazler.com/agent_sandbox_execution_2026_kr" target="_blank" rel="nofollow noopener">에이전트 샌드박스 세 층 — 문제는 격리 강도가 아니었습니다</a> <span class="ref-type">튜토리얼</span></li></ul></div>
+  <div class="videos"><b>관련 영상</b><div class="video-list"><a class="video-item" href="https://www.youtube.com/watch?v=8hWb6yvcBCA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/8hWb6yvcBCA/mqdefault.jpg" alt="Sandboxing AI agents: from containers to gVisor, Firecracker and Kata" loading="lazy" width="160" height="90"><span>Sandboxing AI agents: from containers to gVisor, Firecracker and Kata</span></a><a class="video-item" href="https://www.youtube.com/watch?v=STJ_TGhJxzY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/STJ_TGhJxzY/mqdefault.jpg" alt="Container Isolation Explained: gVisor vs Kata vs Firecracker" loading="lazy" width="160" height="90"><span>Container Isolation Explained: gVisor vs Kata vs Firecracker</span></a><a class="video-item" href="https://www.youtube.com/watch?v=VOToAHcnhyA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VOToAHcnhyA/mqdefault.jpg" alt="[한영자막] 샌드박스는 선택이 아닙니다: 코딩 에이전트 격리 방법 4가지" loading="lazy" width="160" height="90"><span>[한영자막] 샌드박스는 선택이 아닙니다: 코딩 에이전트 격리 방법 4가지</span></a></div></div>
+  <a class="back" href="https://aiwiki.work/#loop-sandbox-isolation">← AI Wiki에서 더 보기</a>
+  <div class="added-date">updated at 2026-12-27</div>
+</div>
+<footer class="site-footer">
+  <a href="https://aiwiki.work/">홈</a> · <a href="https://aiwiki.work/about.html">소개</a> · <a href="https://aiwiki.work/privacy.html">개인정보처리방침</a> · <a href="https://aiwiki.work/contact.html">문의</a> · <a href="https://aiwiki.work/updates.html">업데이트 기록</a>
+  <div class="copy">© 2026 AI Wiki · aiwiki.work</div>
+</footer>
+</body>
+</html>
