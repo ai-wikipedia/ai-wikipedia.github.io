@@ -1,3 +1,7 @@
+## 2026-12-29 08:19
+- 추가: theta-weights-model, forward-deployed-engineer, text-to-cad, code-rendered-video, agentic-commerce
+- HOT: open-weights, on-device-ai, mcp, deepseek, ai-for-mathematics
+
 ## 2026-12-28 08:29
 - 추가: opencode, llama-cpp, llm-sycophancy, loop-sandbox-isolation, prefill-decode-disaggregation
 - HOT: open-model-regulation-fight, open-weights, on-device-ai, llm-sycophancy, ai-chip, openai-skydive, prefill-decode-disaggregation

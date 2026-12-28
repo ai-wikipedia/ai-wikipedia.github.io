@@ -468,3 +468,8 @@ llama-cpp	라마.cpp	llama.cpp (Local LLM Inference Engine)	infra
 llm-sycophancy	AI 아첨 현상	LLM Sycophancy	safety
 loop-sandbox-isolation	에이전트 샌드박스 격리	Agent Sandbox Isolation (Firecracker vs gVisor)	agent
 prefill-decode-disaggregation	프리필-디코드 분리	Prefill-Decode Disaggregated Serving	infra
+theta-weights-model	세타	Theta (Foundation Model Trained on Neural Network Weights)	model
+forward-deployed-engineer	현장 배치 엔지니어	Forward Deployed Engineer (FDE)	application
+text-to-cad	텍스트-투-CAD	AI Text-to-CAD	application
+code-rendered-video	코드 렌더링 영상 제작	Code-Rendered Video (Agent-Written Programmatic Video)	application
+agentic-commerce	에이전틱 커머스	Agentic Commerce (Business-to-Agent Economy)	application
