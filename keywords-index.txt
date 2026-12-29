@@ -473,3 +473,8 @@ forward-deployed-engineer	현장 배치 엔지니어	Forward Deployed Engineer (
 text-to-cad	텍스트-투-CAD	AI Text-to-CAD	application
 code-rendered-video	코드 렌더링 영상 제작	Code-Rendered Video (Agent-Written Programmatic Video)	application
 agentic-commerce	에이전틱 커머스	Agentic Commerce (Business-to-Agent Economy)	application
+meta-muse-agent	뮤즈 에이전트	Muse Personal AI Agent (Meta)	agent
+google-adk	구글 ADK	Agent Development Kit (Google ADK)	agent
+mcp-gateway	MCP 게이트웨이	Model Context Protocol Gateway	infra
+gguf	GGUF	GGUF (Quantized Model File Format)	infra
+fastmcp	패스트MCP	FastMCP (Python Framework for MCP Servers)	tooling

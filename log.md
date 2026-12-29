@@ -1,3 +1,7 @@
+## 2026-12-30 08:04
+- 추가: meta-muse-agent, google-adk, mcp-gateway, gguf, fastmcp
+- HOT: claude-code, ai-safeguards-overrefusal, abliteration, deepseek
+
 ## 2026-12-29 08:19
 - 추가: theta-weights-model, forward-deployed-engineer, text-to-cad, code-rendered-video, agentic-commerce
 - HOT: open-weights, on-device-ai, mcp, deepseek, ai-for-mathematics
