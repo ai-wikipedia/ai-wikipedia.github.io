@@ -478,3 +478,8 @@ google-adk	구글 ADK	Agent Development Kit (Google ADK)	agent
 mcp-gateway	MCP 게이트웨이	Model Context Protocol Gateway	infra
 gguf	GGUF	GGUF (Quantized Model File Format)	infra
 fastmcp	패스트MCP	FastMCP (Python Framework for MCP Servers)	tooling
+pirate-context-protocol	파이리트 컨텍스트 프로토콜	Pirate Context Protocol (PCP)	tooling
+conditional-memory	조건부 메모리	Conditional Memory (DeepSeek Engram Lookup Memory)	model
+intelligence-explosion	지능 폭발	Intelligence Explosion (Recursive Self-Improvement)	safety
+full-duplex-voice	전이중 음성 AI	Full-Duplex Speech-to-Speech Models	model
+vertical-ai	버티컬 AI	Vertical AI	application

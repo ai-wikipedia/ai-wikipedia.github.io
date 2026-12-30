@@ -1,3 +1,7 @@
+## 2026-12-31 08:20
+- 추가: pirate-context-protocol, conditional-memory, intelligence-explosion, full-duplex-voice, vertical-ai
+- HOT: claude-opus-5-6, ai-safeguards-overrefusal
+
 ## 2026-12-30 08:04
 - 추가: meta-muse-agent, google-adk, mcp-gateway, gguf, fastmcp
 - HOT: claude-code, ai-safeguards-overrefusal, abliteration, deepseek
