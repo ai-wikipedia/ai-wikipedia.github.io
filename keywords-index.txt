@@ -483,3 +483,8 @@ conditional-memory	조건부 메모리	Conditional Memory (DeepSeek Engram Looku
 intelligence-explosion	지능 폭발	Intelligence Explosion (Recursive Self-Improvement)	safety
 full-duplex-voice	전이중 음성 AI	Full-Duplex Speech-to-Speech Models	model
 vertical-ai	버티컬 AI	Vertical AI	application
+gaussian-splatting	3D 가우시안 스플래팅	3D Gaussian Splatting (3DGS)	model
+t3-code	T3 코드	T3 Code (GUI for Coding Agents)	tooling
+artificial-superintelligence	인공 초지능	Artificial Superintelligence (ASI)	model
+blood-browser	블러드 브라우저	Blood Browser (Headless Browser for AI Agents, Written in Blood)	tooling
+blood-language	블러드 언어	Blood Programming Language	tooling

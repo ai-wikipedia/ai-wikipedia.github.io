@@ -1,3 +1,7 @@
+## 2027-01-01 08:04
+- 추가: gaussian-splatting, t3-code, artificial-superintelligence, blood-browser, blood-language
+- HOT: ai-safeguards-overrefusal, kimi-k3-2-flash, distillation, on-device-ai
+
 ## 2026-12-31 08:20
 - 추가: pirate-context-protocol, conditional-memory, intelligence-explosion, full-duplex-voice, vertical-ai
 - HOT: claude-opus-5-6, ai-safeguards-overrefusal
