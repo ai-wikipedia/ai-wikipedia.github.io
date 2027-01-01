@@ -488,3 +488,8 @@ t3-code	T3 코드	T3 Code (GUI for Coding Agents)	tooling
 artificial-superintelligence	인공 초지능	Artificial Superintelligence (ASI)	model
 blood-browser	블러드 브라우저	Blood Browser (Headless Browser for AI Agents, Written in Blood)	tooling
 blood-language	블러드 언어	Blood Programming Language	tooling
+river-1	리버 1	River-1-Base (River AI)	model
+ai-client-fingerprinting	AI 클라이언트 핑거프린팅	Device Fingerprinting in AI Client Apps	safety
+grok-5	그록 5	Grok 5 (xAI)	model
+wet-pixels	웻 픽셀	Wet Pixels (Pixel Art Agent Skill and Toolkit)	tooling
+herdr	허더	Herdr (Terminal Multiplexer for AI Coding Agents)	tooling

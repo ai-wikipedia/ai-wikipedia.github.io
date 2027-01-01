@@ -1,3 +1,7 @@
+## 2027-01-02 08:02
+- 추가: river-1, ai-client-fingerprinting, grok-5, wet-pixels, herdr
+- HOT: river-1, ai-client-fingerprinting, grok-5, on-device-ai, ai-for-mathematics
+
 ## 2027-01-01 08:04
 - 추가: gaussian-splatting, t3-code, artificial-superintelligence, blood-browser, blood-language
 - HOT: ai-safeguards-overrefusal, kimi-k3-2-flash, distillation, on-device-ai
